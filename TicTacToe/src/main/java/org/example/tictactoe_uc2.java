@@ -1,5 +1,7 @@
 package org.example;
 
+import java.util.Random;
+
 public class tictactoe_uc2 {        static boolean isHumanTurn;
     static char humanSymbol;
     static char computerSymbol;
